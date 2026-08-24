@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Codestore</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Codestore</div>
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>produtos</li>
+                <li>contatos</li>
+            </ul>
+        </nav>
+    </header>
+    <!--circulos no fundo-->
+    <main class="container">
+        <div class="tech-circulo">
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+        </div>
+        <!--campo de rolagem tela principal-->
+        <div class="lista">
+
+            <div class="item ativo">
+
+                <div class="produtos-img">
+                    <img src="img/apple-watch.png" alt="apple-watch">
+                </div>
+
+                <div class="conteudo">
+                    <p class="produto-tag"> Novo Lançamento</p>
+                    <p class="produto-nome">Apple watch sires 10</p>
+                    <p class="descricao">    O Apple Watch Series 10 é o modelo mais fino e leve da Apple, com um design
+                        refinado e a maior tela OLED até hoje. Focado em desempenho e saúde, introduz o chip S10,
+                        carregamento rápido (80% em 30 min) e novos recursos como detecção de apneia do sono, ideal para
+                        monitoramento avançado e uso diário com 64GB de armazenamento.                   </p>
+                    <button class="btn">saiba mais</button>
+                </div>
+
+            </div>
+
+            <div class="item">
+                <div class="produtos-img">
+                    <img src="img/air-pods.png" alt="air-pods">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag"> Som premium</p>
+                    <p class="produto-nome">air pods max</p>
+                    <p class="descricao">O AirPods Max é o fone de ouvido over-ear (que cobre toda a orelha) topo de
+                        linha da Apple, conhecido por combinar um design premium, materiais nobres e alta qualidade
+                        sonora.</p>
+                        <button class="btn">saiba mais</button>
+                </div>
+
+            </div>
+
+            <div class="item">
+                <div class="produtos-img">
+                    <img src="img/vision-pro.png" alt="vision-pro">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag"> Alta performace</p>
+                    <p class="produto-nome">vision pro</p>
+                    <p class="descricao">O Apple Vision Pro é um dispositivo de "computação espacial" de realidade
+                        mista, lançado pela Apple em 2024, que mistura elementos virtuais com o ambiente físico real.
+                    </p>
+                    <button class="btn">saiba mais</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="seta">
+            <button class="seta-btn" id="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff"
+                    class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+                </svg>
+            </button>
+
+            <button class="seta-btn" id="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff"
+                    class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                </svg>
+            </button>
+
+        </div>
+
+        <div class="indicador">
+            <div class="numeros">01</div>
+            <div class="pontos">
+                <div class="ponto ativo"></div>
+                <div class="ponto"></div>
+                <div class="ponto"></div>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+<script src="./script.js"></script>
+
+</html>
